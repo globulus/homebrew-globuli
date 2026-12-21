@@ -1,11 +1,11 @@
-# Globuli 0.5.120 (D-594, D-623). Written by tools/release/publish.sh in the
+# Globuli 0.5.121 (D-594, D-623). Written by tools/release/publish.sh in the
 # Globuli repository; commit it as Formula/globuli.rb in globulus/homebrew-globuli.
 class Globuli < Formula
   desc "Orchestrator that builds a product with coding agents"
   homepage "https://github.com/globulus/globuli-releases"
-  url "https://github.com/globulus/globuli-releases/releases/download/v0.5.120/globuli-0.5.120-darwin-arm64.tar.gz"
-  version "0.5.120"
-  sha256 "68637da63e8df0b462872f3775c8748b8130ebd4d22b43673359c060723e70af"
+  url "https://github.com/globulus/globuli-releases/releases/download/v0.5.121/globuli-0.5.121-darwin-arm64.tar.gz"
+  version "0.5.121"
+  sha256 "e403b42bae7743c37dd72123e2688497e6c5d39d4796939e952729a3571c5093"
   license :cannot_represent
 
   depends_on arch: :arm64
